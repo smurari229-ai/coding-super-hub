@@ -175,9 +175,6 @@ describe('findDuplicates', () => {
           contents: finalPrompt
         });
         setResponse(res.text || 'No response returned from model.');
-      } else {
-        // Other providers
-        setResponse(`[${provider.toUpperCase()} Mode]: API Key required for external non-Gemini inference. Enter your API key above or toggle back to Gemini for built-in processing.`);
       }
     } catch (err: any) {
       setError(err.message || 'Failed to generate AI response');
